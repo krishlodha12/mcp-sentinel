@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/krishlodha12-mcp-sentinel-badge.png)](https://mseep.ai/app/krishlodha12-mcp-sentinel)
+
 # MCP Sentinel
 
 A security toolkit for [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) setup files.
